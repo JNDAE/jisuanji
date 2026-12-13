@@ -13,3 +13,4 @@ function inputDigit(digit) {
         currentInput += digit;
     }
     updateDisplay();
+}
