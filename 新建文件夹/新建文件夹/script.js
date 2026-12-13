@@ -14,3 +14,13 @@ function inputDigit(digit) {
     }
     updateDisplay();
 }
+
+document.querySelectorAll('.btn').forEach(function(button) {
+    button.addEventListener('click', function() {
+        const value = button.dataset.value;
+
+        if(value && value>= '0' && value <= '9') {
+            inputDigit(value);
+        }
+    });
+});
