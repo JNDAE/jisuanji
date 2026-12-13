@@ -1,0 +1,120 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: -1;
+    }
+    background-color: #ce74d6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.calculator {
+    width: 400px;
+    background-color: #63e9c8;
+    padding: 20px;
+    border-radius: 24px;
+    box-shadow: 10px 22px 20px rgba(0, 0, 0, 0.5);
+}
+
+.display {
+    height: 90px;
+    color: #e91a1a;
+    font-size: 52px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 10px 20px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn { 
+    height: 60px;
+    border: none;
+    border-radius: 999px;
+    font-size: 24px;
+    font-weight: bold;
+    color:rgb(23, 26, 225);
+    background-color: #e9e9e9;
+    cursor: pointer;
+    transition: 0.20s;
+}
+
+.btn:hover {
+    filter: brightness(1.2);
+    
+}
+
+/* 鼠标悬停时变亮 */
+.btn:hover {
+  filter: brightness(1.2);
+}
+
+/* 鼠标按下去时微缩，做出按压感 */
+.btn:active {
+  transform: scale(0.92);
+}
+
+/* 7. 特殊按钮单独上色（覆盖上面的深灰色） */
+/* 顶部功能键 AC ⌫ %：浅灰色黑字 */
+.func {
+  background-color: #a5a5a5;
+  color: #000000;
+}
+
+/* 右侧运算符 ÷ × - + 和 =：经典橙色 */
+.operator,
+.equal {
+  background-color: #ff9f0a;
+}
+
+/* 数字 0 按钮：横跨两格 */
+.zero {
+  grid-column: span 2;
+  text-align: left;
+  padding-left: 26px;
+}
+}
+
+.btn:active {
+    transform: scale(0.92);
+}
+
+.func { 
+    background-color: #000000;
+    color:#ff0909;
+}
+
+.operator { 
+    background-color: #f3ff09;
+    color:#a602ff;
+}
+.equal { 
+    background-color: #f51313;
+}
+
+.zero {
+    grid-column: span 2;
+    text-align: left;
+    padding-left: 35px;
+}

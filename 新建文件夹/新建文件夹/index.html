@@ -1,0 +1,60 @@
++<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 1. 这里改的是浏览器最上面标签页的名字 -->
+  <title>我的计算器</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- 2. 下面 body 里面，才是真正显示在网页上的内容！ -->
+<body>
+  
+
+  <!-- 最外层大盒子：把整个计算器包起来，起名 calculator -->
+  <div class="calculator">
+
+    <!-- 小盒子 1：显示屏。既有唯一身份证 id="display"，又有分组 class="display" -->
+    <div id="display" class="display">0</div>
+
+    <!-- 小盒子 2：按键盘。把下面 19 个按钮装在一起，起名 buttons -->
+    <div class="buttons">
+      
+      <!-- 第 1 排按钮（4个） -->
+      <button class="btn func" data-action="clear">AC</button>
+      <button class="btn func" data-action="delete">⌫</button>
+      <button class="btn func" data-value="%">%</button>
+      <button class="btn operator" data-value="/">÷</button>
+
+      <!-- 第 2 排按钮（4个） -->
+      <button class="btn" data-value="7">7</button>
+      <button class="btn" data-value="8">8</button>
+      <button class="btn" data-value="9">9</button>
+      <button class="btn operator" data-value="*">×</button>
+
+      <!-- 第 3 排按钮（4个） -->
+      <button class="btn" data-value="4">4</button>
+      <button class="btn" data-value="5">5</button>
+      <button class="btn" data-value="6">6</button>
+      <button class="btn operator" data-value="-">-</button>
+
+      <!-- 第 4 排按钮（4个） -->
+      <button class="btn" data-value="1">1</button>
+      <button class="btn" data-value="2">2</button>
+      <button class="btn" data-value="3">3</button>
+      <button class="btn operator" data-value="+">+</button>
+
+      <!-- 第 5 排按钮（3个，其中 0 贴了 zero 标签，明天让它占两格宽） -->
+      <button class="btn zero" data-value="0">0</button>
+      <button class="btn" data-value=".">.</button>
+      <button class="btn equal" data-action="calculate">=</button>
+
+    </div> <!-- 这里结束 buttons 小盒子 -->
+
+  </div> <!-- 这里结束 calculator 大盒子 -->
+  <img src="80472549_p0.jpg" alt="">
+  <script src="script.js"></script>
+
+</body>
+</html>
